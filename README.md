@@ -1,5 +1,11 @@
 # Skyline Circuit
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/qq297154117/skyline-circuit/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/qq297154117/skyline-circuit/reward.svg)
+
+Entry for the [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) bounty on make.fun.
+
 An original single-file flight game for the desktop browser. Take off from
 Runway 36, thread six glowing checkpoint rings over a river valley, a city
 and rolling green hills, then bring the aeroplane back and land on the strip.
